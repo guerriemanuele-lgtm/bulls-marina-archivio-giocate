@@ -1,0 +1,9 @@
+ARCHIVIO GIOCATE BULLS MARINA
+Una cartella per ogni giocata. Dentro trovi:
+- <nome>.pdf: regole, cartine e tutto da stampare, gia' impaginato in A4. Basta stampare questo.
+- scheda-<nome>.html: la stessa giocata come pagina web, si apre anche senza internet.
+- cartina-*.jpg: le cartine del campo Avio con la griglia (quadrati da 50 m).
+- punti.csv: i punti con griglia e coordinate GPS, si apre con Excel.
+- punti-<nome>.kml: gli stessi punti da importare su ATAK o Google Earth.
+Coordinate: D2-7 = colonna D, riga 2, casella 7 del tastierino (1 2 3 in alto, 7 8 9 in basso).
+Le giocate nuove si inventano nel thread "Creazione giocate" del progetto.

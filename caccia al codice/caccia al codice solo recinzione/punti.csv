@@ -1,0 +1,43 @@
+﻿Punto;Griglia;Latitudine;Longitudine;Dove
+Busta B1 20 m a nord di Pompe;D2-4;43.640700;13.330547;circa 20 m a nord di Pompe, nastro rosso
+Busta B2 35 m a ovest di Castello;D2-1;43.640897;13.330547;circa 35 m a ovest di Castello, nastro nero
+Busta B3 50 m a sud-est di Ospedale;D4-9;43.639707;13.331074;circa 50 m a sud-est di Ospedale, nastro blu
+Busta B4 40 m a sud-est di Ospedale;E4-4;43.639878;13.331211;circa 40 m a sud-est di Ospedale, nastro bianco
+Busta B5 40 m a sud-est di Collina radar;D4-8;43.639622;13.330845;circa 40 m a sud-est di Collina radar, nastro verde
+Busta B6 30 m a est di Collina radar;D4-5;43.639819;13.330845;circa 30 m a est di Collina radar, nastro giallo
+Busta B7 45 m a est di Ospedale;E3-4;43.640269;13.331341;circa 45 m a est di Ospedale, nastro rosso
+Busta B8 30 m a sud di Collina missili;E3-1;43.640466;13.331341;circa 30 m a sud di Collina missili, nastro bianco
+Busta B9 40 m a sud-ovest di Collina radar;C5-2;43.639550;13.330249;circa 40 m a sud-ovest di Collina radar, nastro nero
+Busta B10 20 m a sud-ovest di Collina radar;C4-5;43.639748;13.330249;circa 20 m a sud-ovest di Collina radar, nastro giallo
+Busta B11 30 m a sud di Villaggio;B4-6;43.639816;13.329817;circa 30 m a sud di Villaggio, nastro blu
+Busta B12 50 m a sud di Villaggio;B4-9;43.639625;13.329886;circa 50 m a sud di Villaggio, nastro verde
+Busta B13 30 m a nord-est di Villaggio;C3-5;43.640269;13.330149;circa 30 m a nord-est di Villaggio, nastro rosso
+Busta B14 35 m a sud di Killer house;C3-2;43.640466;13.330149;circa 35 m a sud di Killer house, nastro giallo
+Busta B15 Collina radar;C4-3;43.639909;13.330348;a Collina radar, nastro bianco
+Busta B16 30 m a nord di Collina radar;C3-9;43.640107;13.330348;circa 30 m a nord di Collina radar, nastro verde
+Busta B17 30 m a ovest di Ospedale;C3-6;43.640197;13.330447;circa 30 m a ovest di Ospedale, nastro nero
+Busta B18 15 m a sud-ovest di Pompe;C3-3;43.640394;13.330447;circa 15 m a sud-ovest di Pompe, nastro blu
+Busta B19 60 m a ovest di Villaggio;A3-9;43.640057;13.329138;circa 60 m a ovest di Villaggio, nastro rosso
+Busta B20 40 m a ovest di Villaggio;B4-1;43.639959;13.329374;circa 40 m a ovest di Villaggio, nastro verde
+Busta B21 45 m a est di Ospedale;E4-1;43.639995;13.331372;circa 45 m a est di Ospedale, nastro giallo
+Busta B22 55 m a est di Ospedale;E3-8;43.640165;13.331509;circa 55 m a est di Ospedale, nastro blu
+Busta B23 50 m a est di Collina missili;F2-8;43.640556;13.332036;circa 50 m a est di Collina missili, nastro bianco
+Busta B24 45 m a est di Collina missili;F2-5;43.640754;13.332036;circa 45 m a est di Collina missili, nastro nero
+Busta B25 45 m a sud di Collina radar;C5-3;43.639458;13.330415;circa 45 m a sud di Collina radar, nastro rosso
+Busta B26 55 m a sud di Collina radar;D5-4;43.639408;13.330678;circa 55 m a sud di Collina radar, nastro blu
+Busta B27 30 m a est di Pompe;D3-2;43.640412;13.330944;circa 30 m a est di Pompe, nastro verde
+Busta B28 30 m a est di Pompe;D2-8;43.640610;13.330944;circa 30 m a est di Pompe, nastro nero
+Busta B29 35 m a nord-est di Castello;E1-4;43.641230;13.331205;circa 35 m a nord-est di Castello, nastro giallo
+Busta B30 50 m a nord-est di Castello;E1-5;43.641230;13.331478;circa 50 m a nord-est di Castello, nastro bianco
+Partenza coppia Alfa - Ingresso;B2-7;43.640565;13.329479;
+Partenza coppia Bravo - Collina missili;E2-5;43.640700;13.331453;
+Partenza coppia Charlie - Killer house;C2-4;43.640776;13.330100;
+Partenza coppia Delta - Castello;D1-9;43.640934;13.331001;
+Partenza coppia Echo - Villaggio;B3-9;43.640062;13.329876;
+Partenza coppia Foxtrot - Ospedale;D3-8;43.640121;13.330827;
+Difesa coppia Alfa - Pompe;D2-7;43.640511;13.330588;
+Difesa coppia Bravo - Ospedale;D3-8;43.640121;13.330827;
+Difesa coppia Charlie - Villaggio;B3-9;43.640062;13.329876;
+Difesa coppia Delta - Collina missili;E2-5;43.640700;13.331453;
+Difesa coppia Echo - Killer house;C2-4;43.640776;13.330100;
+Difesa coppia Foxtrot - Castello;D1-9;43.640934;13.331001;

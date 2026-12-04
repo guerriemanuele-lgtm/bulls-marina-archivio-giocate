@@ -1,0 +1,43 @@
+﻿Punto;Griglia;Latitudine;Longitudine;Dove
+Busta B1 35 m a sud di Collina radar;D5-1;43.639550;13.330547;circa 35 m a sud di Collina radar, nastro rosso
+Busta B2 15 m a sud-est di Collina radar;D4-4;43.639748;13.330547;circa 15 m a sud-est di Collina radar, nastro nero
+Busta B3 60 m a est di Collina missili;F2-2;43.640822;13.332200;circa 60 m a est di Collina missili, nastro blu
+Busta B4 60 m a nord di Container;F2-9;43.640631;13.332270;circa 60 m a nord di Container, nastro bianco
+Busta B5 60 m a sud-ovest di Villaggio;B4-7;43.639698;13.329336;circa 60 m a sud-ovest di Villaggio, nastro verde
+Busta B6 55 m a sud-ovest di Villaggio;B4-8;43.639599;13.329572;circa 55 m a sud-ovest di Villaggio, nastro giallo
+Busta B7 20 m a est di Killer house;C2-3;43.640800;13.330351;circa 20 m a est di Killer house, nastro rosso
+Busta B8 35 m a ovest di Castello;C1-9;43.640940;13.330544;circa 35 m a ovest di Castello, nastro bianco
+Busta B9 45 m a ovest di Villaggio;B3-7;43.640125;13.329355;circa 45 m a ovest di Villaggio, nastro nero
+Busta B10 30 m a sud di Ingresso;B3-4;43.640322;13.329355;circa 30 m a sud di Ingresso, nastro giallo
+Busta B11 35 m a sud-ovest di Pompe;C3-2;43.640340;13.330249;circa 35 m a sud-ovest di Pompe, nastro blu
+Busta B12 25 m a ovest di Pompe;C2-8;43.640538;13.330249;circa 25 m a ovest di Pompe, nastro verde
+Busta B13 40 m a est di Ospedale;E3-7;43.640125;13.331341;circa 40 m a est di Ospedale, nastro rosso
+Busta B14 45 m a sud di Collina missili;E3-4;43.640322;13.331341;circa 45 m a sud di Collina missili, nastro giallo
+Busta B15 25 m a nord di Punto bianca;E4-6;43.639837;13.331738;circa 25 m a nord di Punto bianca, nastro bianco
+Busta B16 35 m a ovest di Container;E4-3;43.640035;13.331738;circa 35 m a ovest di Container, nastro verde
+Busta B17 35 m a nord-est di Laboratorio;E6-1;43.639047;13.331242;circa 35 m a nord-est di Laboratorio, nastro nero
+Busta B18 50 m a nord-est di Laboratorio;E5-7;43.639244;13.331242;circa 50 m a nord-est di Laboratorio, nastro blu
+Busta B19 45 m a sud di Casa canile;F5-6;43.639334;13.332334;circa 45 m a sud di Casa canile, nastro rosso
+Busta B20 25 m a sud-est di Casa canile;F5-3;43.639532;13.332334;circa 25 m a sud-est di Casa canile, nastro verde
+Busta B21 40 m a nord-ovest di Laboratorio;D5-7;43.639191;13.330547;circa 40 m a nord-ovest di Laboratorio, nastro giallo
+Busta B22 55 m a sud di Collina radar;D5-4;43.639388;13.330547;circa 55 m a sud di Collina radar, nastro blu
+Busta B23 55 m a ovest di Punto bianca;D5-3;43.639478;13.331043;circa 55 m a ovest di Punto bianca, nastro bianco
+Busta B24 50 m a ovest di Punto bianca;D4-9;43.639676;13.331043;circa 50 m a ovest di Punto bianca, nastro nero
+Busta B25 30 m a ovest di Punto bianca;E4-7;43.639694;13.331341;circa 30 m a ovest di Punto bianca, nastro rosso
+Busta B26 40 m a nord-ovest di Punto bianca;E4-1;43.639891;13.331341;circa 40 m a nord-ovest di Punto bianca, nastro blu
+Busta B27 35 m a nord-ovest di Container;F3-1;43.640340;13.331937;circa 35 m a nord-ovest di Container, nastro verde
+Busta B28 45 m a sud-est di Collina missili;F2-7;43.640538;13.331937;circa 45 m a sud-est di Collina missili, nastro nero
+Busta B29 40 m a sud-ovest di Collina radar;C4-7;43.639622;13.330050;circa 40 m a sud-ovest di Collina radar, nastro giallo
+Busta B30 30 m a sud-est di Villaggio;C4-4;43.639819;13.330050;circa 30 m a sud-est di Villaggio, nastro bianco
+Partenza coppia Alfa - Laboratorio;D6-5;43.638904;13.330876;
+Partenza coppia Bravo - Collina missili;E2-5;43.640700;13.331453;
+Partenza coppia Charlie - Ospedale;D3-8;43.640121;13.330827;
+Partenza coppia Delta - Ingresso;B2-7;43.640565;13.329479;
+Partenza coppia Echo - Container;F3-8;43.640089;13.332185;
+Partenza coppia Foxtrot - Villaggio;B3-9;43.640062;13.329876;
+Difesa coppia Alfa - Pompe;D2-7;43.640511;13.330588;
+Difesa coppia Bravo - Cucce;G4-8;43.639727;13.332752;
+Difesa coppia Charlie - Casa canile;F4-5;43.639739;13.332194;
+Difesa coppia Delta - Punto bianca;E4-9;43.639638;13.331675;
+Difesa coppia Echo - Killer house;C2-4;43.640776;13.330100;
+Difesa coppia Foxtrot - Castello;D1-9;43.640934;13.331001;
