@@ -1,0 +1,12 @@
+﻿Punto;Griglia;Latitudine;Longitudine;Dove
+Base Terrestri (respawn);C4-6;43.63986;13.33045;a Collina radar, punto base, cerchio di 10 m col nastro
+Base Marziani (respawn);D1-9;43.64093;13.33100;a Castello, punto base, cerchio di 10 m col nastro
+Bomba (partenza);D3-6;43.64030;13.33107;circa 30 m a nord-est di Ospedale, valigetta a terra, ben visibile
+Pilota Terrestri (busta nastro blu);C2-2;43.64084;13.33025;circa 15 m a nord-est di Killer house, busta nascosta ma raggiungibile
+Punto vulnerabile Terrestri 1: Generatore Dello Stargate;D5-1;43.63944;13.33066;circa 50 m a sud di Collina radar, cartello in alto ben visibile, codice FALCO 3
+Punto vulnerabile Terrestri 2: Torre Radar;C3-5;43.64028;13.33021;circa 35 m a nord-est di Villaggio, cartello in alto ben visibile, codice ASPIDE 8
+Punto vulnerabile Terrestri 3: Deposito Munizioni;D4-3;43.64001;13.33103;circa 20 m a sud-est di Ospedale, cartello in alto ben visibile, codice LUPO 5
+Pilota Marziani (busta nastro verde);C3-4;43.64030;13.32995;circa 30 m a nord di Villaggio, busta nascosta ma raggiungibile
+Punto vulnerabile Marziani 1: Reattore Al Plasma;E1-4;43.64122;13.33129;circa 40 m a nord-est di Castello, cartello in alto ben visibile, codice ZETA 4
+Punto vulnerabile Marziani 2: Antenna Subspaziale;D2-7;43.64055;13.33070;a Pompe, cartello in alto ben visibile, codice ORIONE 7
+Punto vulnerabile Marziani 3: Deposito Energia;E2-5;43.64065;13.33148;a Collina missili, cartello in alto ben visibile, codice NEBULA 2
