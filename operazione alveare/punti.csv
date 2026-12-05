@@ -1,0 +1,8 @@
+﻿Punto;Griglia;Latitudine;Longitudine;Dove
+Alfa - partenza Task Force;B2-7;43.64058;13.32950;a Ingresso, punto di partenza e di rientro
+Bravo - prigione (comandante);D3-8;43.64012;13.33083;a Ospedale, casotto, manichino con bandiera rossa in tasca
+Charlie - pattuglia milizia;D2-4;43.64075;13.33067;circa 30 m a nord di Pompe, 1-2 miliziani al via
+Delta - pattuglia milizia;C3-5;43.64030;13.33017;circa 35 m a nord-est di Villaggio, 1-2 miliziani al via
+Echo - sito missilistico;E2-5;43.64070;13.33145;a Collina missili, paletto con bandiera dove si lega il codice
+Foxtrot - estrazione;B3-9;43.64006;13.32988;a Villaggio, qui si accende il fumogeno
+Ospedale milizia (esempio);E2-1;43.64087;13.33129;circa 25 m a nord-ovest di Collina missili, la milizia lo sceglie entro 40 m da Echo, nastro 5 m e bandiera

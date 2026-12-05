@@ -1,11 +1,12 @@
 ARCHIVIO GIOCATE BULLS MARINA
 Una cartella per ogni giocata. Dentro trovi:
-- <nome>.pdf: regole, cartine e tutto da stampare, gia' impaginato in A4. Basta stampare questo.
+- <nome>.pdf: scheda per l'arbitro (regole, cartine, posizioni), in A4.
+- <nome>-da-stampare.pdf: ordini, cartelli, card e fogli punti da stampare per la giornata.
+- book-giocatori-<nome>.pdf e .html: il briefing per i giocatori, senza posizioni segrete.
 - scheda-<nome>.html: la stessa giocata come pagina web, si apre anche senza internet.
 - cartina-*.jpg: le cartine del campo Avio con la griglia (quadrati da 50 m).
 - punti.csv: i punti con griglia e coordinate GPS, si apre con Excel.
 - punti-<nome>.kml: gli stessi punti da importare su ATAK o Google Earth.
 Coordinate: D2-7 = colonna D, riga 2, casella 7 del tastierino (1 2 3 in alto, 7 8 9 in basso).
+Dalla 05 in poi sono le vecchie giocate del club (2012-2018) adattate al Campo Avio dentro la recinzione: in ogni scheda c'e' il riquadro "Cosa e' cambiato rispetto alla giocata originale".
 Le giocate nuove si inventano nel thread "Creazione giocate" del progetto.
-
-Questa cartella si aggiorna da sola da GitHub ogni 30 minuti (attività "Bulls Marina - aggiorna archivio giocate"). Non modificare i file qui: le modifiche vanno chieste a Claude.

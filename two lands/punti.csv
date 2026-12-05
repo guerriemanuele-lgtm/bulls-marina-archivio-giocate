@@ -1,0 +1,9 @@
+﻿Punto;Griglia;Latitudine;Longitudine;Dove
+Sbarco pattuglia attaccante;B3-9;43.64006;13.32988;a Villaggio, 
+Respawn difensori;D3-1;43.64048;13.33061;a Pompe, nastro 5 m
+1 RADAR;C4-6;43.63986;13.33045;a Collina radar, cartello col codice da fotografare
+2 QG;C2-4;43.64078;13.33010;a Killer house, busta col messaggio cifrato
+3 MISSILE;E2-5;43.64070;13.33145;a Collina missili, barattolo NUCLEO
+4 LABORATORIO;D3-8;43.64012;13.33083;a Ospedale, provetta colorata
+5 DEPOSITO;D1-9;43.64093;13.33100;a Castello, cassa con scritto DEPOSITO
+Esfiltrazione;B2-7;43.64058;13.32950;a Ingresso, linea a terra col nastro
